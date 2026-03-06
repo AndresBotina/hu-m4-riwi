@@ -1,0 +1,15 @@
+{
+  "name": "streamhub-mongodb",
+  "version": "1.0.0",
+  "description": "StreamHub MongoDB project for Week 3",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node index.js",
+    "datos": "node scripts/datos_iniciales.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.0.0",
+    "mongoose": "^8.0.0"
+  }
+}
